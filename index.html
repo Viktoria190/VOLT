@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Головна — VOLT.UA | Електроніка та гаджети Київ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">⚡</span>
+        <span>VOLT<span style="color:var(--accent);">.UA</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html" class="active" data-i18n="nav_home">Головна</a>
+        <a href="catalog.html"  data-i18n="nav_catalog">Каталог</a>
+        <a href="product.html"  data-i18n="nav_demo">Демо товару</a>
+        <a href="about.html"  data-i18n="nav_about">Про нас і доставка</a>
+        <a href="contacts.html"  data-i18n="nav_contacts">Контакти</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="uk" onclick="setLanguage('uk')">UA</button>
+          <button type="button" class="lang-btn" data-lang="en" onclick="setLanguage('en')">EN</button>
+        </div>
+
+        <button type="button" class="cart-trigger" onclick="openCart()">
+          <span>🛒</span>
+          <span data-i18n="cart_btn">Кошик</span>
+          <span class="cart-count">0</span>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div>
+            <div class="hero-pill" data-i18n="hero_pill">⚡ Шоурум у Києві • Доставка за 2 години</div>
+            <h1 data-i18n="hero_title">Технології майбутнього у світлому мінімалізмі</h1>
+            <p data-i18n="hero_subtitle">Офіційні гаджети, смартфони, аудіо та розумний дім із гарантією 24 місяці. Тестуйте пристрої онлайн у режимі інтерактивної демонстрації або в нашому просторі в центрі Києва.</p>
+            <div class="hero-cta">
+              <a href="catalog.html" class="btn btn-primary" data-i18n="hero_cta_catalog">Перейти до каталогу</a>
+              <a href="product.html" class="btn btn-secondary" data-i18n="hero_cta_demo">Інтерактивне демо</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-visual-stage">
+              <div class="hero-device-icon">📱</div>
+              <span style="font-size:0.82rem;font-weight:600;color:var(--accent);margin-top:8px;">AetherPhone 16 Pro Titanium</span>
+            </div>
+            <div class="hero-specs-row">
+              <div class="mini-stat">
+                <span data-i18n="stat_delivery">Доставка по Києву</span>
+                <strong data-i18n="stat_delivery_val">від 2 годин</strong>
+              </div>
+              <div class="mini-stat">
+                <span data-i18n="stat_warranty">Гарантія</span>
+                <strong data-i18n="stat_warranty_val">24 місяці</strong>
+              </div>
+              <div class="mini-stat">
+                <span data-i18n="stat_installment">Оплата частинами</span>
+                <strong data-i18n="stat_installment_val">0% до 12 міс.</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:12px;">
+      <div class="container">
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-icon">🛡️</div>
+            <h3 data-i18n="ben_1_t">Офіційна техніка</h3>
+            <p data-i18n="ben_1_d">Лише сертифіковані гаджети з повною гарантією виробника.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">🚀</div>
+            <h3 data-i18n="ben_2_t">Експрес-доставка Київ</h3>
+            <p data-i18n="ben_2_d">Кур'єром по Києву в день замовлення або Новою Поштою по Україні.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">📍</div>
+            <h3 data-i18n="ben_3_t">Живий шоурум</h3>
+            <p data-i18n="ben_3_d">Київ, вул. Велика Васильківська, 72 — тестуйте перед покупкою.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">♻️</div>
+            <h3 data-i18n="ben_4_t">Trade-In обмін</h3>
+            <p data-i18n="ben_4_d">Миттєва оцінка вашого старого гаджета зі знижкою до 40% на новий.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="sec_hits_title">Популярні гаджети</h2>
+            <p data-i18n="sec_hits_sub">Відібрані бестселери з високим рейтингом покупців</p>
+          </div>
+          <a href="catalog.html" class="btn btn-secondary btn-sm" data-i18n="sec_all_link">Увесь каталог →</a>
+        </div>
+        <div class="products-grid" id="featured-products"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom:12px;">
+            <span class="logo-badge">⚡</span>
+            <span>VOLT<span style="color:var(--accent);">.UA</span></span>
+          </a>
+          <p data-i18n="footer_desc">Сучасний інтернет-магазин електроніки та гаджетів у Києві. Естетика технологій у кожній деталі.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_nav">Навігація</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+            <li><a href="catalog.html" data-i18n="nav_catalog">Каталог</a></li>
+            <li><a href="product.html" data-i18n="nav_demo">Демо товару</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_clients">Клієнтам</h4>
+          <ul>
+            <li><a href="about.html" data-i18n="nav_about">Про нас і доставка</a></li>
+            <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+            <li><a href="catalog.html">Trade-In & Гарантія</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_contacts">Контакти (Київ)</h4>
+          <ul>
+            <li data-i18n="footer_address">м. Київ, вул. Велика Васильківська, 72</li>
+            <li><a href="tel:+380442345678">+38 (044) 234-56-78</a></li>
+            <li data-i18n="footer_hours">Щодня: 09:00 – 21:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer_rights">© 2026 VOLT.UA — Усі права захищено.</span>
+        <span class="author-credit">
+          Цей сайт розроблено Дзюбас Вікторією 2026 <a href="mailto:viktoriaofficial20.12.06@gmail.com">viktoriaofficial20.12.06@gmail.com</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Overlay -->
+  <div class="overlay" id="global-overlay" onclick="closeAllModals()"></div>
+
+  <!-- Interactive Cart Drawer -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Cart">
+    <div class="drawer-header">
+      <h3 data-i18n="cart_title">Ваш кошик</h3>
+      <button type="button" class="close-btn" onclick="closeAllModals()">✕</button>
+    </div>
+
+    <div class="cart-items" id="cart-items-list"></div>
+
+    <div class="drawer-footer">
+      <div class="promo-row">
+        <input type="text" id="promo-input" data-i18n-placeholder="promo_placeholder" placeholder="Промокод (спробуйте VOLT10)" />
+        <button type="button" class="btn btn-secondary btn-sm" onclick="applyPromo()" data-i18n="promo_apply">ОК</button>
+      </div>
+      <div class="summary-line">
+        <span data-i18n="cart_subtotal">Сума товарів:</span>
+        <strong id="cart-subtotal-val">0 ₴</strong>
+      </div>
+      <div class="summary-line" id="cart-discount-row" style="display:none;color:var(--mint);">
+        <span data-i18n="cart_discount">Знижка (10%):</span>
+        <strong id="cart-discount-val">-0 ₴</strong>
+      </div>
+      <div class="summary-line summary-total">
+        <span data-i18n="cart_total">Разом до сплати:</span>
+        <span id="cart-total-val">0 ₴</span>
+      </div>
+      <button type="button" class="btn btn-primary" style="width:100%;" onclick="openCheckout()" data-i18n="checkout_btn">
+        Оформити замовлення
+      </button>
+    </div>
+  </aside>
+
+  <!-- Quick Product Demo Modal -->
+  <div class="modal" id="quick-demo-modal" role="dialog" aria-modal="true">
+    <div id="quick-demo-body"></div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal" id="checkout-modal" role="dialog" aria-modal="true">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;">
+      <h3 data-i18n="checkout_title">Швидке оформлення замовлення</h3>
+      <button type="button" class="close-btn" onclick="closeAllModals()">✕</button>
+    </div>
+    <form onsubmit="submitCheckout(event)">
+      <div class="form-group">
+        <label data-i18n="checkout_name">Ваше ім'я та прізвище</label>
+        <input type="text" required placeholder="Олександр Коваленко" />
+      </div>
+      <div class="form-group">
+        <label data-i18n="checkout_phone">Номер телефону</label>
+        <input type="tel" required placeholder="+38 (067) 123-45-67" />
+      </div>
+      <div class="form-group">
+        <label data-i18n="checkout_city">Місто та спосіб доставки</label>
+        <input type="text" required value="м. Київ — Експрес-кур'єр або самовивіз (вул. Велика Васильківська, 72)" />
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;" data-i18n="checkout_confirm">
+        Підтвердити замовлення
+      </button>
+    </form>
+  </div>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
